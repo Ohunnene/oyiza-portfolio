@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Portfolio of Isah Oyiza Mariam, an aspiring data analyst building practical Excel skills." />
+<title>Isah Oyiza Mariam — Data Analyst</title>
+<style>
+:root{--ink:#202124;--muted:#667085;--blue:#1769e0;--blue2:#eaf2ff;--paper:#fff;--soft:#f6f8fb;--line:#e3e8ef;--green:#2b8a5a;--orange:#d47719;--shadow:0 12px 36px rgba(24,39,75,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:inherit}.wrap{width:min(1100px,calc(100% - 48px));margin:auto}.nav{position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(227,232,239,.9);background:rgba(255,255,255,.92);backdrop-filter:blur(12px)}.nav .wrap{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.02em}.navlinks{display:flex;gap:28px}.navlinks a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:700}.navlinks a:hover,.navlinks a:focus{color:var(--blue)}
+.hero{padding:92px 0 68px;background:linear-gradient(180deg,#fff 0%,#f7faff 100%)}.hero-grid{display:grid;grid-template-columns:1.45fr .7fr;gap:64px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:2px;background:var(--blue)}h1{margin:18px 0 20px;max-width:760px;font-size:clamp(45px,6vw,76px);line-height:1.02;letter-spacing:-.055em}.lead{max-width:670px;margin:0;color:var(--muted);font-size:20px;line-height:1.65}.actions{display:flex;gap:12px;margin-top:34px}.btn{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:0 20px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:800}.btn.primary{border-color:var(--blue);background:var(--blue);color:white}.btn:hover{transform:translateY(-1px)}.profile-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow)}
+.avatar {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+.profile-meta{padding-top:18px}.profile-meta b{font-size:18px}.profile-meta span{display:block;color:var(--muted);font-size:14px}.status{display:flex;align-items:center;gap:8px;margin-top:14px;color:var(--green);font-size:13px;font-weight:700}.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
+section{padding:80px 0}.section-head {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 32px;
+}
+
+.section-copy {
+    max-width: 600px;
+    margin: 0;
+}.kicker{margin:0 0 8px;color:var(--blue);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}h2{margin:0;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.04em}.section-copy{max-width:470px;margin:0;color:var(--muted)}.skills{background:var(--soft)}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{min-height:116px;padding:20px;border:1px solid var(--line);border-radius:10px;background:white}.skill .num{color:var(--blue);font-size:12px;font-weight:800}.skill h3{margin:18px 0 0;font-size:16px;line-height:1.3}
+.project-list{display:grid;gap:30px}.project{display:grid;grid-template-columns:1.08fr .92fr;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:white;box-shadow:0 4px 18px rgba(20,35,70,.04)}.project:nth-child(even) .visual{order:2}.visual{min-height:350px;padding:0;background:#f1f6fe;display:flex;align-items:stretch;justify-content:stretch;overflow:hidden}
+.note a {
+    display: inline-block;
+    color: #1769e0;
+    font-weight: 700;
+    text-decoration: none;
+}
+.skill-category {
+    margin: 35px 0 18px;
+    font-size: 1.2rem;
+}
+.note a:hover {
+    text-decoration: underline;
+}
+
+.project-video {
+    margin-top: 24px;
+}
+.project-video h4 {
+    margin: 0 0 12px;
+    font-size: 16px;
+}
+.project-video video {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 10px;
+    background: #111;
+}
+
+.visual {
+    min-height: 350px;
+    padding: 0;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+    object-fit: contain;
+    display: block;
+}
+.project-body{padding:42px}.tag{display:inline-block;padding:5px 9px;border-radius:6px;background:var(--blue2);color:var(--blue);font-size:12px;font-weight:800}.project h3{margin:18px 0 12px;font-size:28px;letter-spacing:-.03em}.project p{color:var(--muted)}.project ul{padding-left:18px;color:#414854}.note{margin-top:20px;padding:12px;border-left:3px solid var(--orange);background:#fff8ef;color:#85501a;font-size:13px}.dash{width:100%;padding:16px;border:1px solid #d6e0ee;border-radius:12px;background:white;box-shadow:0 18px 32px rgba(38,72,130,.12)}.dash-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.dash-title{font-size:12px;font-weight:800}.dots{display:flex;gap:4px}.dots i{display:block;width:6px;height:6px;border-radius:50%;background:#d5dce7}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.metric{padding:9px;border-radius:6px;background:#f7f9fc}.metric small{display:block;color:#7c8799;font-size:7px}.metric strong{font-size:13px}.chart{height:128px;margin-top:10px;padding:12px;border:1px solid #edf0f4;border-radius:7px;display:flex;align-items:end;gap:7px}.bar{flex:1;min-width:8px;border-radius:3px 3px 0 0;background:#6aa6ee}.bar.alt{background:#a9c9ef}.pie-wrap{display:grid;grid-template-columns:118px 1fr;gap:15px;align-items:center;margin-top:12px}.pie{width:110px;height:110px;border-radius:50%;background:conic-gradient(#1769e0 0 38%,#64a2eb 38% 67%,#b9d3f4 67% 86%,#e5eef9 86%)}.legend{display:grid;gap:9px;font-size:9px;color:#667085}.legend span:before{content:"";display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:2px;background:#1769e0}.legend span:nth-child(2):before{background:#64a2eb}.legend span:nth-child(3):before{background:#b9d3f4}.legend span:nth-child(4):before{background:#e5eef9}.student-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}.score-table{width:100%;border-collapse:collapse;font-size:8px}.score-table th,.score-table td{padding:7px;border-bottom:1px solid #eef1f5;text-align:left}.score-table th{color:#7c8799}.score-table td:last-child{font-weight:800;color:var(--green)}.mini-line{height:114px;position:relative;border-left:1px solid #dfe6ef;border-bottom:1px solid #dfe6ef}.mini-line svg{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px)}
+.about{background:#172338;color:white}.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}.about .kicker{color:#88b9f6}.about p{margin:0;color:#c7d0dd;font-size:19px}.timeline{margin-top:28px;padding:22px;border:1px solid rgba(255,255,255,.14);border-radius:10px}.timeline b{display:block}.timeline span{color:#9caabd;font-size:14px}.placeholder{padding:12px 14px;border:1px dashed #b9c1ce;border-radius:8px;color:#7a8493;font-size:14px}.footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer .wrap{display:flex;justify-content:space-between;gap:20px}
+/* Contact section */
+.contact-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 38px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--soft);
+}
+
+.contact-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .contact-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+@media(max-width:800px){.wrap{width:min(100% - 32px,680px)}.navlinks{display:none}.hero{padding-top:58px}.hero-grid,.project,.about-grid{grid-template-columns:1fr}.profile-card{max-width:360px}.skill-grid{grid-template-columns:1fr 1fr}.project:nth-child(even) .visual{order:0}.section-head,.about-grid{gap:32px}.actions{flex-wrap:wrap}}
+@media(max-width:480px){.skill-grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.student-grid{grid-template-columns:1fr}.project-body{padding:28px}
+.pie-wrap{grid-template-columns:100px 1fr}.pie{width:90px;height:90px}.footer .wrap{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main navigation"><div class="wrap"><div class="brand">IOM.</div><div class="navlinks"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Aspiring Data Analyst</div><h1>Turning organized data into clear insights.</h1><p class="lead">I’m <strong>Isah Oyiza Mariam</strong>, an aspiring Data Analyst building practical Excel and SQL skills in data cleaning, organization, analysis and visualization.</p><div class="actions"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a></div></div><aside class="profile-card" aria-label="Profile card"><div class="avatar">
+    <img src="images/oyiza.jpeg" alt="Isah Oyiza Mariam">
+</div><div class="profile-meta"><b>Isah Oyiza Mariam</b><span>Data Analyst • Nigeria</span><div class="status">Learning and open to opportunities</div></div></aside></div></header>
+<main>
+<section id="skills" class="skills">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <p class="kicker">Capabilities</p>
+                <h2>Growing practical Excel and SQL skills.</h2>
+            </div>
+            <p class="section-copy">
+                A foundation in organizing, cleaning and presenting data clearly,
+                with continued learning through hands-on practice.
+            </p>
+        </div>
+
+        <!-- Excel Skills -->
+        <h3 class="skill-category">Microsoft Excel</h3>
+        <div class="skill-grid">
+            <article class="skill"><span class="num">01</span><h3>Excel formulas</h3></article>
+            <article class="skill"><span class="num">02</span><h3>PivotTables</h3></article>
+            <article class="skill"><span class="num">03</span><h3>Charts & visualization</h3></article>
+            <article class="skill"><span class="num">04</span><h3>Data cleaning</h3></article>
+            <article class="skill"><span class="num">05</span><h3>Conditional formatting</h3></article>
+            <article class="skill"><span class="num">06</span><h3>Sorting & filtering</h3></article>
+            <article class="skill"><span class="num">07</span><h3>Data organization</h3></article>
+            <article class="skill"><span class="num">08</span><h3>Spreadsheet analysis</h3></article>
+        </div>
+
+        <!-- SQL Skills -->
+        <h3 class="skill-category">SQL / MySQL</h3>
+        <div class="skill-grid">
+            <article class="skill"><span class="num">01</span><h3>SQL queries</h3></article>
+            <article class="skill"><span class="num">02</span><h3>Data retrieval (SELECT)</h3></article>
+            <article class="skill"><span class="num">03</span><h3>Filtering & sorting</h3></article>
+            <article class="skill"><span class="num">04</span><h3>JOIN operations</h3></article>
+            <article class="skill"><span class="num">05</span><h3>Aggregate functions</h3></article>
+            <article class="skill"><span class="num">06</span><h3>GROUP BY & HAVING</h3></article>
+            <article class="skill"><span class="num">07</span><h3>Subqueries</h3></article>
+            <article class="skill"><span class="num">08</span><h3>Database management</h3></article>
+        </div>
+
+        <!-- Currently Learning -->
+        <h3 class="skill-category">Currently Learning</h3>
+        <div class="skill-grid">
+            <article class="skill"><span class="num">01</span><h3>Power BI</h3></article>
+            <article class="skill"><span class="num">02</span><h3>Python</h3></article>
+        </div>
+
+    </div>
+</section><section id="projects"><div class="wrap"><div class="section-head"><div><p class="kicker">Selected work</p><h2>Excel practice projects.</h2></div>
+    <div class="project-list">
+<article class="project"><div class="visual"><img src="images/European sales Dashboard.png" alt="Personal Expense Dashboard screenshot"></div><div class="project-body"><span class="tag">Excel • Practice project</span><h3>European sales Dashboard</h3> 
+    <p>
+        An interactive Excel dashboard designed to analyze European sales
+        performance, track key business metrics and identify trends across
+        products, sales channels and countries.
+    </p>
+     <ul>
+        <li>Track total revenue, gross profit and products sold using KPI cards.</li>
+        <li>Analyze sales performance across years, quarters, months and days.</li>
+        <li>Identify top-performing products and product categories.</li>
+        <li>Compare revenue and gross profit trends using charts.</li>
+        <li>Evaluate sales channel performance and geographical distribution.</li>
+        <li>Use interactive slicers to filter and explore sales data.</li>
+    </ul>
+<div class="note">
+    <a href="https://1drv.ms/x/c/1644554c92596bf6/IQBezEUVX3G0SJ_XCvQHt4W4AdjmHsO5qmn883yc9eu2kDU?e=hljvMN"
+       target="_blank"
+       rel="noopener noreferrer">
+       View Excel Workbook
+    </a>
+</div>
+<div class="project-video">
+    <h4>Dashboard Demonstration</h4>
+   <iframe
+    src="https://drive.google.com/file/d/1CscJohnB9tzCO3wR5QZ-wMpHTmqHbx66/preview"
+    width="100%"
+    height="300"
+    allow="autoplay"
+    allowfullscreen>
+</iframe>
+</div></div></article>
+<!-- <article class="project"><div class="visual"><img src="images/retail-sales.png" alt="Retail Sales Analysis screenshot"></div><div class="project-body"><span class="tag">Excel • Practice project</span><h3>Retail Sales Analysis</h3><p>An analysis of sales performance by product, region and salesperson, presented through an executive-style dashboard.</p><ul><li>Clean and structure raw sales records</li><li>Identify top products and regions</li><li>Compare performance with PivotTables</li><li>Present revenue trends in charts</li></ul><div class="note"><strong>Placeholder:</strong> Add the dataset source, final findings and dashboard link.</div></div></article>
+<article class="project"><div class="visual"><img src="images/student-performance.png" alt="Student Performance Analysis screenshot"></div><div class="project-body"><span class="tag">Excel • Practice project</span><h3>Student Performance Analysis</h3><p>A structured analysis of student scores to calculate grades, pass rates and performance patterns.</p><ul><li>Clean and validate score records</li><li>Calculate averages, grades and pass rates</li><li>Highlight results with conditional formatting</li><li>Compare subjects and performance groups</li></ul><div class="note"><strong>Placeholder:</strong> Add completed charts, workbook link and evidence-based observations.</div></div></article>
+--> </div></div>
+<section id="sql-projects">
+    <div class="section-head">
+        <div>
+            <span class="eyebrow">DATABASE PROJECTS</span>
+            <h2>SQL & Database Projects.</h2>
+        </div>
+    </div>
+<article class="project">
+
+    <div class="visual">
+        <img src="images/banking-database.png"
+             alt="Banking Database Relationship Diagram">
+    </div>
+
+    <div class="project-body">
+
+        <span class="tag">SQL • Database Design</span>
+
+        <h3>Banking Database Management System</h3>
+
+        <p>
+            A relational database project designed to organize
+            banking information and establish relationships
+            between customers, accounts and branches.
+        </p>
+
+        <ul>
+            <li>Design relational database tables.</li>
+            <li>Define primary and foreign key relationships.</li>
+            <li>Apply database constraints and data types.</li>
+            <li>Organize banking records using SQL.</li>
+            <li>Write SQL queries to retrieve and manage data.</li>
+        </ul>
+
+        <div class="note">
+            <a href="YOUR-SQL-PROJECT-LINK"
+               target="_blank"
+               rel="noopener noreferrer">
+               View SQL Project
+            </a>
+        </div>
+
+    </div>
+</article>
+</section>
+</section>
+<section id="about" class="about">
+    <div class="wrap about-grid">
+
+        <div>
+            <p class="kicker">About me</p>
+            <h2>Curious, careful and committed to learning.</h2>
+        </div>
+
+        <div>
+            <p>
+               I’m at the beginning of my data analysis journey, developing the practical skills needed to turn raw information into organized, understandable insights. I currently work with Microsoft Excel, SQL and continue to strengthen my abilities through structured practice projects.
+            </p>
+
+            <div class="timeline">
+                <b>Education & Training</b>
+
+                <span>
+                    <strong>B.Sc. Computer Science</strong><br>
+                    Confluence University of Science and Technology<br>
+                    Second Class Upper Division (CGPA: 4.44/5.00)
+                </span>
+                <span>
+                    <br><strong>Professional Learning</strong><br>
+Currently expanding my knowledge of data analytics, with a focus on Microsoft Excel and SQL/MySQL, while developing foundational skills in Power BI and Python through structured learning.
+                </span>
+        </div>
+        <div class="timeline">
+    <b>Certifications & Training</b>
+
+    <span>
+        <strong>Associate Data Analyst</strong><br>
+        DataCamp – Aug 2026<br>
+        <a href="https://drive.google.com/file/d/11Eww06d1VEN3VYUR-ZMhqSrUE7CN2Jm0/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+            View Certificate
+        </a>
+    </span>
+    <span>
+        <br><strong>Data Analysis Training</strong><br>
+        SLA(She.Leads.Africa) – Aug 2026<br>
+        <a href="https://drive.google.com/file/d/14h0rxAeMxfbH0QIIq2O2cTQRC1MilpsO/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+            View Certificate
+        </a>
+    </span>
+</div>
+
+    </div>
+</section>
+<section id="contact">
+    <div class="wrap">
+        <div class="contact-card">
+
+            <div>
+                <p class="kicker">Contact</p>
+                <h2>Let’s connect.</h2>
+                <p>
+                    Open to learning opportunities, internships
+                    and entry-level data projects.
+                </p>
+            </div>
+
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=oyizaisahma@gmail.com" target="_blank">Email</a>
+
+                <a href="https://www.linkedin.com/in/oyiza-isah-146376325/" target="_blank">LinkedIn</a>
+
+                <a href="https://github.com/Ohunnene" target="_blank">GitHub</a>
+                <a href="https://wa.me/2347016887112? text=Hello%2C%20I%20came%20across%20your%20portfolio%20and%20would%20like%20us%20to%20discuss."
+       target="_blank" rel="noopener noreferrer">
+        WhatsApp
+    </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><span>© 2026 Isah Oyiza Mariam</span><span></span></div></footer>
+</body>
+</html>
